@@ -1,8 +1,8 @@
 [package]
 name = "armature-compression"
-version = "0.6.0"
+version = "0.7.0"
 edition = "2024"
-rust-version = "1.94.1"
+rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
 repository = "https://github.com/quinnjr/armature-compression"
@@ -13,7 +13,7 @@ categories = ["compression", "web-programming"]
 
 [dependencies]
 # Core dependencies
-armature-core = { version = "0.12" }
+armature-core = { version = "0.14" }
 async-trait = "0.1"
 thiserror = "2.0"
 tracing = "0.1"
